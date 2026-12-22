@@ -1,0 +1,1 @@
+Code and tests are authoritative over these docs. Last checked: 2026-12-13 (protocol version 4, session takeover M1 / M2 / M3, host workbench GUI and TUI, numeric device codes, host UI, Markdown editing, old pairing removed). Sources are in `docs/` in the repository.
